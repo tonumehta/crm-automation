@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.local
+credentials/token.json
+credentials/oauth_client.json
+credentials/*.json
+!credentials/README.md
+data/crm_local.json
+data/*.json
+!templates/crm_seed.json
+*.log
